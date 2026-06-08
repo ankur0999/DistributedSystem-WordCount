@@ -1,0 +1,17 @@
+com/protozoa/Coordinator.class
+com/protozoa/Work.class
+com/protozoa/ReduceFunction.class
+com/protozoa/MapFunction.class
+com/protozoa/ExampleArgs.class
+com/protozoa/Main.class
+com/protozoa/ReportReply.class
+com/protozoa/KeyValue.class
+com/protozoa/ReportArgs.class
+com/protozoa/WorkArgs.class
+com/protozoa/WorkReply.class
+com/protozoa/WorkType.class
+com/protozoa/Worker$1.class
+com/protozoa/CoordinatorUtil.class
+com/protozoa/ExampleReply.class
+com/protozoa/Worker.class
+com/protozoa/WorkStatus.class
